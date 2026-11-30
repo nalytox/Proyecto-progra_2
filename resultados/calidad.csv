@@ -1,0 +1,4 @@
+regla,llega_al_optimo,falta_1,faltan_2_o_mas,promedio_faltante
+Greedy (termina primero),1000,0,0,0
+La más corta,922,77,1,0.079
+Empieza primero,807,180,13,0.206

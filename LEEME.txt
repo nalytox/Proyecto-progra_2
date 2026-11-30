@@ -1,0 +1,12 @@
+pruebas.py, experimentos.py y graficos_informe.py van en la misma carpeta que planificador.py (no lo modifican).
+
+python pruebas.py            22 pruebas con unittest: uso normal, casos límite y 500 días al azar contra la exhaustiva.
+python experimentos.py       mide tiempos (n de 1 a 22 y greedy hasta 100 000) y calidad (1 000 días al azar),
+                             y deja CSV y gráficos PNG y SVG en la carpeta resultados.
+python graficos_informe.py   genera las figuras (PDF) y las tablas (LaTeX) del informe a partir de los CSV
+                             de resultados, en la carpeta resultados/informe.
+
+actividades_ejemplo.csv tiene las diez actividades de ejemplo; se cargan con la opción 2 del menú.
+
+Los tiempos de la carpeta resultados se midieron con Python 3.13 en Linux. En otro computador
+cambian los números, pero no la forma de las curvas. Los gráficos necesitan matplotlib 3.7 o superior.
